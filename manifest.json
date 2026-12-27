@@ -1,0 +1,10 @@
+{
+  "name": "MagicRinObserverCompat",
+  "version_number": "1.0.1",
+  "website_url": "https://qingju.me",
+  "description": "Compatibility rebuild of Hikaria's MagicRinObserver for current GTFO, integrated with HawCore settings and shared enemy names. Feedback: qingju.me",
+  "dependencies": [
+    "BepInEx-BepInExPack_GTFO-3.2.4",
+    "HawChow-HawCore-1.1.9"
+  ]
+}
